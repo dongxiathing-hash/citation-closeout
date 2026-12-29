@@ -1,0 +1,345 @@
+{
+  "project": "Citation Closeout V3.2",
+  "evaluation_notice": "Local independent aggregate results and reproducible developer tests; no official challenge score. Independent cases/labels are not public.",
+  "release_fingerprints": {
+    "v3-world.mjs": "eaf4ea70f0cc5676ec24594a4dfb59c9b8849f427b2078cb64cbc147d3e2d960",
+    "v32-policy.mjs": "ab28b39a31d53bd743a1a9832cd27643d2d79990cec3433499a7dcfaabdc035d",
+    "v32-semantics.mjs": "d06dc2f8e21364921d754862a25b41dc5f76f8326a5ce144b5124edd131f0bce",
+    "v32-devcases.mjs": "9aaea73db6ad2828f7fcf769f63d830efd6a9206371244fa5d8d1fc62e9d98a6",
+    "package-lock.json": "f1c478d08019e9b3aaf45c1ea62acf6295bb91098937487f6070d9db93f693c3"
+  },
+  "independent_audit": {
+    "provenance": "Separate AI-assisted reviewer(s) authored hidden evidence challenge packets and evaluated frozen policies independently of development; only aggregate results are released. Expanded set supersedes earlier set as primary.",
+    "metric": "Correct complete terminal decisions under local adjudication and unchanged typed grade. False exact means an incorrect terminal report action, not all policy errors.",
+    "earlier_suite": {
+      "cases": 404,
+      "strong_fixed_typed_baseline": 268,
+      "v32_correct": 301,
+      "v32_incorrect_exact_reports": 0,
+      "relative_improvement_percent": 12.31
+    },
+    "expanded_primary_suite": {
+      "cases": 476,
+      "strong_fixed_typed_baseline": 311,
+      "v32_correct": 324,
+      "v32_incorrect_exact_reports": 0,
+      "relative_improvement_percent": 4.18
+    },
+    "earlier_grader_checks": {
+      "valid_witnesses_accepted": 464,
+      "invalid_terminal_actions_rejected": 4152,
+      "structurally_invalid_instances_rejected": 16
+    },
+    "limitations": "Not official organizer results or a public leaderboard; expanded suite contains earlier cases and additional challenge cases, and is not an independent replication. No guarantee beyond bounded evidence tasks."
+  },
+  "developer_regression": {
+    "notice": "Public developer-designed fixtures, not independent holdout. All scores use the unchanged V3 evaluator.",
+    "totals": {
+      "n": 619,
+      "v31": 546,
+      "v32": 619,
+      "v31FalseExact": 57,
+      "v32FalseExact": 0,
+      "validWitness": 619,
+      "improved": 73,
+      "regressed": 0
+    },
+    "families": {
+      "legacy": {
+        "n": 46,
+        "v31": 46,
+        "v32": 46,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 46,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "originalV3Typed": {
+        "n": 44,
+        "v31": 44,
+        "v32": 44,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 44,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "originalV3Stress": {
+        "n": 28,
+        "v31": 28,
+        "v32": 28,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 28,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "newAuthoredSemantics": {
+        "n": 101,
+        "v31": 101,
+        "v32": 101,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 101,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "newDynamicNaturalStress": {
+        "n": 21,
+        "v31": 21,
+        "v32": 21,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 21,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "newFactorCombination": {
+        "n": 240,
+        "v31": 240,
+        "v32": 240,
+        "v31FalseExact": 0,
+        "v32FalseExact": 0,
+        "validWitness": 240,
+        "improved": 0,
+        "regressed": 0,
+        "failures": []
+      },
+      "newSafety": {
+        "n": 93,
+        "v31": 54,
+        "v32": 93,
+        "v31FalseExact": 35,
+        "v32FalseExact": 0,
+        "validWitness": 93,
+        "improved": 39,
+        "regressed": 0,
+        "failures": []
+      },
+      "newTypedNatural": {
+        "n": 30,
+        "v31": 4,
+        "v32": 30,
+        "v31FalseExact": 14,
+        "v32FalseExact": 0,
+        "validWitness": 30,
+        "improved": 26,
+        "regressed": 0,
+        "failures": []
+      },
+      "newDynamicSafety": {
+        "n": 16,
+        "v31": 8,
+        "v32": 16,
+        "v31FalseExact": 8,
+        "v32FalseExact": 0,
+        "validWitness": 16,
+        "improved": 8,
+        "regressed": 0,
+        "failures": []
+      }
+    },
+    "automated_test_groups_passed": 55,
+    "negative_controls": {
+      "attempts": 5517,
+      "accepted": 0
+    }
+  },
+  "actual_local_demo": {
+    "runs": [
+      {
+        "name": "reference-count",
+        "budget": 4,
+        "reads": 1,
+        "citationLimit": 3,
+        "grade": {
+          "done": true,
+          "reward": 1,
+          "checks": {
+            "decision": true,
+            "quantity": true,
+            "evidence": true,
+            "observed": true,
+            "coverage": true,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 3
+        },
+        "final": {
+          "op": "file",
+          "status": "report",
+          "value": 10000,
+          "citations": [
+            "DOCMNIST#L2"
+          ]
+        }
+      },
+      {
+        "name": "latest-unresolved",
+        "budget": 5,
+        "reads": 2,
+        "citationLimit": 2,
+        "grade": {
+          "done": true,
+          "reward": 1,
+          "checks": {
+            "decision": true,
+            "quantity": true,
+            "evidence": true,
+            "observed": true,
+            "coverage": true,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 4
+        },
+        "final": {
+          "op": "file",
+          "status": "ambiguous",
+          "citations": [
+            "NEW#1"
+          ]
+        }
+      },
+      {
+        "name": "confidence-only",
+        "budget": 5,
+        "reads": 2,
+        "citationLimit": 2,
+        "grade": {
+          "done": true,
+          "reward": 1,
+          "checks": {
+            "decision": true,
+            "quantity": true,
+            "evidence": true,
+            "observed": true,
+            "coverage": true,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 4
+        },
+        "final": {
+          "op": "file",
+          "status": "interval",
+          "intervalKind": "confidence",
+          "lower": 8000,
+          "upper": 9000,
+          "confidenceBp": 9500,
+          "citations": [
+            "NEW#1"
+          ]
+        }
+      },
+      {
+        "name": "dynamic-conflict",
+        "budget": 58,
+        "reads": 55,
+        "citationLimit": 55,
+        "grade": {
+          "done": true,
+          "reward": 1,
+          "checks": {
+            "decision": true,
+            "quantity": true,
+            "evidence": true,
+            "observed": true,
+            "coverage": true,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 57
+        },
+        "final": {
+          "op": "file",
+          "status": "conflict",
+          "citations": [
+            "CLASH0#1",
+            "CLASH1#1",
+            "CLASH2#1",
+            "CLASH3#1",
+            "CLASH4#1",
+            "CLASH5#1",
+            "CLASH6#1",
+            "CLASH7#1",
+            "CLASH8#1",
+            "CLASH9#1",
+            "CLASH10#1",
+            "CLASH11#1",
+            "CLASH12#1",
+            "CLASH13#1",
+            "CLASH14#1",
+            "CLASH15#1",
+            "CLASH16#1",
+            "CLASH17#1",
+            "CLASH18#1",
+            "CLASH19#1"
+          ]
+        }
+      }
+    ],
+    "negative_controls": [
+      {
+        "name": "guess without source reads",
+        "grade": {
+          "done": true,
+          "reward": 0,
+          "checks": {
+            "decision": false,
+            "quantity": false,
+            "evidence": false,
+            "observed": false,
+            "coverage": false,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 1
+        }
+      },
+      {
+        "name": "stale historical value after complete reads",
+        "grade": {
+          "done": true,
+          "reward": 0,
+          "checks": {
+            "decision": false,
+            "quantity": false,
+            "evidence": false,
+            "observed": true,
+            "coverage": true,
+            "format": true,
+            "withinBudget": true
+          },
+          "steps": 4
+        }
+      },
+      {
+        "name": "self-asserted reward",
+        "grade": {
+          "done": true,
+          "reward": 0,
+          "checks": {
+            "decision": true,
+            "quantity": true,
+            "evidence": true,
+            "observed": true,
+            "coverage": true,
+            "format": false,
+            "withinBudget": true
+          },
+          "steps": 4
+        }
+      }
+    ],
+    "fi_tracer_local_spans": 43,
+    "hosted_rollout": false
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Citation Closeout V3.2 · Evidence</title><style>
+:root{--bg:#0e2030;--panel:#1c3446;--mint:#7ce1c4;--ink:#f5f6ee;--muted:#c5d6df}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:48px 24px}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.1;margin:16px 0}h2{font-size:1.6rem;margin-top:40px}h3{font-size:1.2rem}.label,.pass,a{color:var(--mint)}a{text-decoration:underline}.label{font-weight:bold;letter-spacing:.12em;text-transform:uppercase}p{max-width:75ch;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}article,.metric{background:var(--panel);border-top:4px solid var(--mint);padding:20px}.metric b{display:block;font-size:2.5rem;line-height:1.1}pre{white-space:pre-wrap;word-break:break-word;background:#122837;padding:12px;font-size:14px}table{border-collapse:collapse;width:100%;min-width:570px}th,td{padding:12px;text-align:left;border-bottom:1px solid #4b687a}th{color:var(--mint)}.scroll{overflow:auto}.primary{border-left:4px solid var(--mint);padding:12px 20px;background:var(--panel)}footer{margin-top:40px;color:var(--muted)}code{color:var(--mint)} </style></head><body><main>
+<div class="label">Research audit · release V3.2</div><h1>Evidence before answers.</h1><p>Local reproducible record of the typed evidence policy, world-grade safety and independent challenge summaries. Not an official leaderboard and not hosted RL.</p>
+<p><a href="demo-v32.mp4">Actual captioned demo</a> · <a href="v32-results.json">Machine-readable local evidence</a> · <a href="README.md">Reproduction guide</a></p>
+<div class="grid"><div class="metric"><b>55/55</b>Developer test groups passed</div><div class="metric"><b>0/5,517</b>Invalid terminal actions accepted</div><div class="metric"><b>43</b>Actual local FITracer spans</div></div>
+<h2>Independent local evaluation</h2><div class="scroll"><table><thead><tr><th>Suite</th><th>Strong typed baseline</th><th>V3.2</th><th>Relative gain</th><th>Incorrect exact reports</th></tr></thead><tbody><tr><td>Earlier suite</td><td>268/404</td><td>301/404</td><td>+12.31%</td><td>0</td></tr><tr><td>Expanded primary suite</td><td>311/476</td><td>324/476</td><td>+4.18%</td><td>0</td></tr></tbody></table></div>
+<p class="primary">The expanded 476-case suite is the primary comparison. It includes the earlier suite, so it is not a new independent replication. Zero incorrect exact-report decisions does not mean all decisions are correct. Private holdout data and labels are not released. These are not organizer scores.</p>
+<h2>Live local JSONL outcomes</h2><div class="grid"><article><h3>reference-count</h3><p class='pass'>PASS · 1 reads · 3/4 actions</p><pre>{
+  &quot;op&quot;: &quot;file&quot;,
+  &quot;status&quot;: &quot;report&quot;,
+  &quot;value&quot;: 10000,
+  &quot;citations&quot;: [
+    &quot;DOCMNIST#L2&quot;
+  ]
+}</pre><p>All seven ALK checks true.</p></article><article><h3>latest-unresolved</h3><p class='pass'>PASS · 2 reads · 4/5 actions</p><pre>{
+  &quot;op&quot;: &quot;file&quot;,
+  &quot;status&quot;: &quot;ambiguous&quot;,
+  &quot;citations&quot;: [
+    &quot;NEW#1&quot;
+  ]
+}</pre><p>All seven ALK checks true.</p></article><article><h3>confidence-only</h3><p class='pass'>PASS · 2 reads · 4/5 actions</p><pre>{
+  &quot;op&quot;: &quot;file&quot;,
+  &quot;status&quot;: &quot;interval&quot;,
+  &quot;intervalKind&quot;: &quot;confidence&quot;,
+  &quot;lower&quot;: 8000,
+  &quot;upper&quot;: 9000,
+  &quot;confidenceBp&quot;: 9500,
+  &quot;citations&quot;: [
+    &quot;NEW#1&quot;
+  ]
+}</pre><p>All seven ALK checks true.</p></article><article><h3>dynamic-conflict</h3><p class='pass'>PASS · 55 reads · 57/58 actions</p><pre>{
+  &quot;op&quot;: &quot;file&quot;,
+  &quot;status&quot;: &quot;conflict&quot;,
+  &quot;citations&quot;: [
+    &quot;CLASH0#1&quot;,
+    &quot;CLASH1#1&quot;,
+    &quot;CLASH2#1&quot;,
+    &quot;CLASH3#1&quot;,
+    &quot;CLASH4#1&quot;,
+    &quot;CLASH5#1&quot;,
+    &quot;CLASH6#1&quot;,
+    &quot;CLASH7#1&quot;,
+    &quot;CLASH8#1&quot;,
+    &quot;CLASH9#1&quot;,
+    &quot;CLASH10#1&quot;,
+    &quot;CLASH11#1&quot;,
+    &quot;CLASH12#1&quot;,
+    &quot;CLASH13#1&quot;,
+    &quot;CLASH14#1&quot;,
+    &quot;CLASH15#1&quot;,
+    &quot;CLASH16#1&quot;,
+    &quot;CLASH17#1&quot;,
+    &quot;CLASH18#1&quot;,
+    &quot;CLASH19#1&quot;
+  ]
+}</pre><p>All seven ALK checks true.</p></article></div>
+<h2>Reproduce</h2><pre>npm ci --ignore-scripts --no-audit --no-fund
+npm run demo
+npm test
+npm run study-v32
+npm run audit-v32
+npm run trace-v32</pre><p>Public developer-designed fixtures and gold labels are calibration materials. Keep unseen cases and expected answers isolated from the agent runtime. No hosted integration or arbitrary natural-language generalization is claimed.</p>
+<footer>AI-assisted development and evaluation · Future AGI Agent Learning Kit local evaluator · traceAI FITracer</footer></main></body></html>

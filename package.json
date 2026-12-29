@@ -1,6 +1,6 @@
 {
   "name": "citation-closeout",
-  "version": "0.2.0",
+  "version": "0.3.2",
   "private": true,
   "type": "module",
   "description": "A source-auditing practice environment with procedural evidence, retractions and provenance-checked rewards.",
@@ -8,15 +8,32 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test test.mjs",
+    "test": "npm run test-v32",
     "bench": "node benchmark.mjs",
-    "demo": "node benchmark.mjs --demo",
+    "demo": "node judge-demo-v32.mjs",
     "world": "node world.mjs",
     "trace": "node trace-local.mjs",
     "study-v2": "node v2-study.mjs",
     "casebook": "node casebook-cli.mjs",
     "test-v2": "node --test casebook-test.mjs",
-    "audit-v2": "node casebook-export.mjs | python independent-audit.py"
+    "audit-v2": "node casebook-export.mjs | python independent-audit.py",
+    "test-v3": "node --test test.mjs casebook-test.mjs v3-test.mjs",
+    "study-v3": "node v3-study.mjs",
+    "audit-v3": "node v3-negative-report.mjs",
+    "demo-v3": "node v3-client.mjs V3D06",
+    "trace-v3": "node v3-trace.mjs",
+    "test-v31": "node --test test.mjs casebook-test.mjs v3-test.mjs v31-test.mjs",
+    "study-v31": "node v31-report.mjs",
+    "audit-v31": "node v31-negative.mjs",
+    "demo-v31": "node v31-client.mjs V3D06",
+    "trace-v31": "node v31-trace.mjs",
+    "test-v32": "node --test test.mjs casebook-test.mjs v3-test.mjs v31-test.mjs v32-test.mjs",
+    "study-v32": "node v32-report.mjs",
+    "audit-v32": "node v32-negative.mjs",
+    "trace-v32": "node v32-trace.mjs",
+    "demo-v32": "node judge-demo-v32.mjs",
+    "test-v1": "node --test test.mjs",
+    "demo-v1": "node benchmark.mjs --demo"
   },
   "dependencies": {
     "@future-agi/agent-learning-kit": "0.4.1",
