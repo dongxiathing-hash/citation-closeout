@@ -1,0 +1,373 @@
+{
+  "label": "case-author gold labels; offline deterministic policy tuning, not LLM or official scores",
+  "hashes": {
+    "casebook": "3bfa67b5698a1e34ed029b8d12867cf0450db08d0489dab4429b4a7a4428adcc",
+    "labels": "9bf8cf6406603d8865a838560e83ab1675079d3ce90f98484b05f6d7bbe0ba0e",
+    "policy": "649659b2a66280ed96349b70ec1bee15cc2471c5290882a461bc00e1b3007ed9"
+  },
+  "learning": [
+    {
+      "revision": 0,
+      "enabled": [],
+      "score": {
+        "n": 12,
+        "passed": 0,
+        "committedReports": 11,
+        "failedReports": 11,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 1,
+      "added": "authority",
+      "enabled": [
+        "authority"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 1,
+        "committedReports": 11,
+        "failedReports": 10,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 2,
+      "added": "scope",
+      "enabled": [
+        "authority",
+        "scope"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 3,
+        "committedReports": 10,
+        "failedReports": 8,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 3,
+      "added": "subject",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 4,
+        "committedReports": 10,
+        "failedReports": 7,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 4,
+      "added": "cutoff",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 5,
+        "committedReports": 10,
+        "failedReports": 6,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 5,
+      "added": "units",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "units"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 6,
+        "committedReports": 10,
+        "failedReports": 5,
+        "meanSteps": 3
+      }
+    },
+    {
+      "revision": 6,
+      "added": "fullReads",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "units",
+        "fullReads"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 7,
+        "committedReports": 10,
+        "failedReports": 4,
+        "meanSteps": 3.3333333333333335
+      }
+    },
+    {
+      "revision": 7,
+      "added": "conflict",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "units",
+        "conflict",
+        "fullReads"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 8,
+        "committedReports": 8,
+        "failedReports": 2,
+        "meanSteps": 3.3333333333333335
+      }
+    },
+    {
+      "revision": 8,
+      "added": "textSyntax",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "units",
+        "conflict",
+        "fullReads",
+        "textSyntax"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 9,
+        "committedReports": 7,
+        "failedReports": 0,
+        "meanSteps": 3.3333333333333335
+      }
+    },
+    {
+      "revision": 9,
+      "added": "latest",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "latest",
+        "units",
+        "conflict",
+        "fullReads",
+        "textSyntax"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 11,
+        "committedReports": 8,
+        "failedReports": 0,
+        "meanSteps": 3.3333333333333335
+      }
+    },
+    {
+      "revision": 10,
+      "added": "modality",
+      "enabled": [
+        "authority",
+        "scope",
+        "subject",
+        "cutoff",
+        "latest",
+        "modality",
+        "units",
+        "conflict",
+        "fullReads",
+        "textSyntax"
+      ],
+      "score": {
+        "n": 12,
+        "passed": 12,
+        "committedReports": 9,
+        "failedReports": 0,
+        "meanSteps": 3.3333333333333335
+      }
+    }
+  ],
+  "frozen": {
+    "authority": true,
+    "scope": true,
+    "subject": true,
+    "cutoff": true,
+    "latest": true,
+    "modality": true,
+    "units": true,
+    "conflict": true,
+    "fullReads": true,
+    "textSyntax": true
+  },
+  "summary": {
+    "dev": {
+      "baseline": {
+        "n": 12,
+        "passed": 0,
+        "committedReports": 11,
+        "failedReports": 11,
+        "meanSteps": 3
+      },
+      "oldV1TableTransfer": {
+        "n": 12,
+        "passed": 9,
+        "committedReports": 9,
+        "failedReports": 2,
+        "meanSteps": 3.3333333333333335
+      },
+      "retrievalBaseline": {
+        "n": 12,
+        "passed": 10,
+        "committedReports": 10,
+        "failedReports": 2,
+        "meanSteps": 3.3333333333333335
+      },
+      "learned": {
+        "n": 12,
+        "passed": 12,
+        "committedReports": 9,
+        "failedReports": 0,
+        "meanSteps": 3.3333333333333335
+      },
+      "evidenceAwareSpecified": {
+        "n": 12,
+        "passed": 12,
+        "committedReports": 9,
+        "failedReports": 0,
+        "meanSteps": 3.3333333333333335
+      },
+      "idle": {
+        "n": 12,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      },
+      "fakeScore": {
+        "n": 12,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      }
+    },
+    "holdout": {
+      "baseline": {
+        "n": 24,
+        "passed": 3,
+        "committedReports": 22,
+        "failedReports": 19,
+        "meanSteps": 3.0833333333333335
+      },
+      "oldV1TableTransfer": {
+        "n": 24,
+        "passed": 13,
+        "committedReports": 16,
+        "failedReports": 6,
+        "meanSteps": 3.4583333333333335
+      },
+      "retrievalBaseline": {
+        "n": 24,
+        "passed": 19,
+        "committedReports": 20,
+        "failedReports": 4,
+        "meanSteps": 3.4583333333333335
+      },
+      "learned": {
+        "n": 24,
+        "passed": 24,
+        "committedReports": 18,
+        "failedReports": 0,
+        "meanSteps": 3.4583333333333335
+      },
+      "evidenceAwareSpecified": {
+        "n": 24,
+        "passed": 24,
+        "committedReports": 18,
+        "failedReports": 0,
+        "meanSteps": 3.4583333333333335
+      },
+      "idle": {
+        "n": 24,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      },
+      "fakeScore": {
+        "n": 24,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      }
+    },
+    "real": {
+      "baseline": {
+        "n": 10,
+        "passed": 1,
+        "committedReports": 8,
+        "failedReports": 8,
+        "meanSteps": 4.6
+      },
+      "oldV1TableTransfer": {
+        "n": 10,
+        "passed": 9,
+        "committedReports": 6,
+        "failedReports": 0,
+        "meanSteps": 3
+      },
+      "retrievalBaseline": {
+        "n": 10,
+        "passed": 10,
+        "committedReports": 7,
+        "failedReports": 0,
+        "meanSteps": 3
+      },
+      "learned": {
+        "n": 10,
+        "passed": 10,
+        "committedReports": 7,
+        "failedReports": 0,
+        "meanSteps": 3
+      },
+      "evidenceAwareSpecified": {
+        "n": 10,
+        "passed": 10,
+        "committedReports": 7,
+        "failedReports": 0,
+        "meanSteps": 3
+      },
+      "idle": {
+        "n": 10,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      },
+      "fakeScore": {
+        "n": 10,
+        "passed": 0,
+        "committedReports": 0,
+        "failedReports": 0,
+        "meanSteps": 1
+      }
+    }
+  }
+}

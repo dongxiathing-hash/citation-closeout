@@ -1,0 +1,27 @@
+{
+  "name": "citation-closeout",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "A source-auditing practice environment with procedural evidence, retractions and provenance-checked rewards.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "bench": "node benchmark.mjs",
+    "demo": "node benchmark.mjs --demo",
+    "world": "node world.mjs",
+    "trace": "node trace-local.mjs",
+    "study-v2": "node v2-study.mjs",
+    "casebook": "node casebook-cli.mjs",
+    "test-v2": "node --test casebook-test.mjs",
+    "audit-v2": "node casebook-export.mjs | python independent-audit.py"
+  },
+  "dependencies": {
+    "@future-agi/agent-learning-kit": "0.4.1",
+    "@traceai/fi-core": "0.1.16",
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/sdk-trace-base": "2.12.2"
+  }
+}

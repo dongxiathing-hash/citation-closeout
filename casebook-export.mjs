@@ -1,0 +1,1 @@
+import {cases} from './casebook.mjs';import {labels} from './gold-labels.mjs';console.log(JSON.stringify({cases,labels}));
