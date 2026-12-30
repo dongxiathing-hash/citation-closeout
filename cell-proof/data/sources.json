@@ -1,0 +1,30 @@
+{
+  "TPS00001.tsv": {
+    "origin": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TPS00001/A.JAN.AT+BE+BG+HR+CY+CZ+DK+EE+FI+FR+DE+EL+HU+IE+IT+LV+LT+LU+MT+NL+PL+PT+RO+SK+SI+ES+SE?format=TSV&startPeriod=2015&endPeriod=2025",
+    "resolved": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TPS00001/A.JAN.AT+BE+BG+HR+CY+CZ+DK+EE+FI+FR+DE+EL+HU+IE+IT+LV+LT+LU+MT+NL+PL+PT+RO+SK+SI+ES+SE?format=TSV&startPeriod=2015&endPeriod=2025",
+    "bytes": 3154,
+    "sha256": "fd146953f1a629110fcf94507ad14a5a290597cfdfbe920fbb225cc051a2d007",
+    "accessedUtc": "2026-12-30T13:46:24.400441+00:00"
+  },
+  "TPS00001.stat.json": {
+    "origin": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/TPS00001?freq=A&indic_de=JAN&lang=en&sinceTimePeriod=2015&untilTimePeriod=2025&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE",
+    "resolved": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/TPS00001?freq=A&indic_de=JAN&lang=en&sinceTimePeriod=2015&untilTimePeriod=2025&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE",
+    "bytes": 9143,
+    "sha256": "fff8f2ad340d2c2e5fd40a5e0c235e72abf7664c457a3922e7717736e93146c3",
+    "accessedUtc": "2026-12-30T13:46:24.495152+00:00"
+  },
+  "TOUR_OCC_ARNAT.tsv": {
+    "origin": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TOUR_OCC_ARNAT/A..NR.I551-I553.AT+BE+BG+HR+CY+CZ+DK+EE+FI+FR+DE+EL+HU+IE+IT+LV+LT+LU+MT+NL+PL+PT+RO+SK+SI+ES+SE?format=TSV&startPeriod=2015&endPeriod=2025",
+    "resolved": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TOUR_OCC_ARNAT/A..NR.I551-I553.AT+BE+BG+HR+CY+CZ+DK+EE+FI+FR+DE+EL+HU+IE+IT+LV+LT+LU+MT+NL+PL+PT+RO+SK+SI+ES+SE?format=TSV&startPeriod=2015&endPeriod=2025",
+    "bytes": 10414,
+    "sha256": "885ebbd94bfee7ad1af866ba1b37f41e75d290f36f477aaa3a73182049a5b5a0",
+    "accessedUtc": "2026-12-30T13:46:29.863241+00:00"
+  },
+  "TOUR_OCC_ARNAT.stat.json": {
+    "origin": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/TOUR_OCC_ARNAT?freq=A&unit=NR&nace_r2=I551-I553&lang=en&sinceTimePeriod=2015&untilTimePeriod=2025&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE",
+    "resolved": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/TOUR_OCC_ARNAT?freq=A&unit=NR&nace_r2=I551-I553&lang=en&sinceTimePeriod=2015&untilTimePeriod=2025&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE",
+    "bytes": 16857,
+    "sha256": "7357adc57fe67026420bb2d754174d5296947ab4e9fe39086516915f9ede1069",
+    "accessedUtc": "2026-12-30T13:46:29.891873+00:00"
+  }
+}
