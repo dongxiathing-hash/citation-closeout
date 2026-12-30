@@ -1,0 +1,11 @@
+{
+  "sample": 293,
+  "pass": 293,
+  "falseExact": 0,
+  "correctedDrafts": 155,
+  "cleanDrafts": 138,
+  "correctlyKept": 138,
+  "badDrafts": 155,
+  "correctlyChanged": 155,
+  "actualTraceSpans": 1465
+}

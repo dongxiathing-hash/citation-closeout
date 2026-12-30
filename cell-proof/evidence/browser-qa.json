@@ -1,0 +1,39 @@
+{
+  "origin": "http://127.0.0.1:18799",
+  "networkOutsideLoopback": [],
+  "javascriptErrors": [],
+  "cases": [
+    {
+      "scope": "TPS00001/freq=A;geo=FR;indic_de=JAN;time=2025",
+      "result": 1,
+      "spanCount": 5,
+      "traceId": "943f189f1bfca34ea52022553d6f0f07"
+    },
+    {
+      "scope": "TOUR_OCC_ARNAT/c_resid=FOR;freq=A;geo=AT;nace_r2=I551-I553;time=2019;unit=NR",
+      "result": 1,
+      "spanCount": 5,
+      "traceId": "02acd298b40c80c97594c586f8176e73"
+    }
+  ],
+  "recordedFrames": 132,
+  "sourceCaptureFPS": 4,
+  "viewports": [
+    {
+      "w": 320,
+      "doc": 320
+    },
+    {
+      "w": 390,
+      "doc": 390
+    },
+    {
+      "w": 768,
+      "doc": 768
+    },
+    {
+      "w": 1200,
+      "doc": 1200
+    }
+  ]
+}

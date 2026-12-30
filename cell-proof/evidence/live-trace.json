@@ -1,0 +1,161 @@
+{
+  "label": "Human-led, AI-assisted. Real local Future AGI FITracer / ALK output. The draft is synthetic, the primary sources are real. Not a hosted or official leaderboard result.",
+  "seed": 461930,
+  "receipts": [
+    {
+      "case": "TPS00001/freq=A;geo=FR;indic_de=JAN;time=2025",
+      "source": {
+        "table": "TPS00001",
+        "scope": {
+          "freq": "A",
+          "indic_de": "JAN",
+          "geo": "FR",
+          "time": "2025"
+        },
+        "updated": "2026-11-26T11:00:00+0100",
+        "tsvSha256": "fd146953f1a629110fcf94507ad14a5a290597cfdfbe920fbb225cc051a2d007",
+        "jsonStatSha256": "fff8f2ad340d2c2e5fd40a5e0c235e72abf7664c457a3922e7717736e93146c3",
+        "tsvRowColumn": [
+          13,
+          12
+        ],
+        "jsonStatPosition": 109,
+        "officialValue": 68882600,
+        "sourceFlag": "p",
+        "literalTSV": [
+          "freq,indic_de,geo\\TIME_PERIOD",
+          "A,JAN,FR",
+          "2025 ",
+          "68882600 p"
+        ],
+        "officialCellUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/TPS00001?freq=A&geo=FR&indic_de=JAN&time=2025",
+        "datasetUrl": "https://ec.europa.eu/eurostat/databrowser/view/tps00001/default/table?lang=en"
+      },
+      "draftEvents": [
+        {
+          "kind": "tentative_unverified_draft",
+          "number": 68882600,
+          "source": "digest-89d6a22f:R1"
+        },
+        {
+          "kind": "corrected_or_qualified_after_primary",
+          "submittedStatus": "ambiguous",
+          "submittedValue": null,
+          "verifiedCitations": [
+            "src-ca9d7257:R13C12"
+          ]
+        }
+      ],
+      "terminal": {
+        "op": "file",
+        "status": "ambiguous",
+        "citations": [
+          "src-ca9d7257:R13C12"
+        ]
+      },
+      "grade": {
+        "done": true,
+        "reward": 1,
+        "checks": {
+          "decision": true,
+          "quantity": true,
+          "evidence": true,
+          "observed": true,
+          "coverage": true,
+          "format": true,
+          "withinBudget": true
+        },
+        "steps": 4
+      },
+      "actions": [
+        {
+          "action": {
+            "op": "catalog"
+          }
+        },
+        {
+          "action": {
+            "op": "read",
+            "id": "digest-89d6a22f"
+          },
+          "sourceTitle": "Synthetic research digest for this exercise (not Eurostat)"
+        },
+        {
+          "action": {
+            "op": "read",
+            "id": "src-ca9d7257"
+          },
+          "sourceTitle": "Official TSV cell extract, unchanged literal fields; row/column refer to the recorded snapshot."
+        },
+        {
+          "action": {
+            "op": "file",
+            "status": "ambiguous",
+            "citations": [
+              "src-ca9d7257:R13C12"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "spans": [
+    {
+      "name": "tool.catalog",
+      "traceId": "cfb20c6ed3a1767429ddbc6b71495716",
+      "spanId": "fc59cf493354757c",
+      "parent": "ded1919126531be9",
+      "attributes": {
+        "tool.name": "catalog"
+      }
+    },
+    {
+      "name": "tool.read",
+      "traceId": "cfb20c6ed3a1767429ddbc6b71495716",
+      "spanId": "596f9f2cc9ce9347",
+      "parent": "ded1919126531be9",
+      "attributes": {
+        "tool.name": "read",
+        "source.id": "digest-89d6a22f"
+      }
+    },
+    {
+      "name": "tool.read",
+      "traceId": "cfb20c6ed3a1767429ddbc6b71495716",
+      "spanId": "d8281a9105049429",
+      "parent": "ded1919126531be9",
+      "attributes": {
+        "tool.name": "read",
+        "source.id": "src-ca9d7257"
+      }
+    },
+    {
+      "name": "tool.file",
+      "traceId": "cfb20c6ed3a1767429ddbc6b71495716",
+      "spanId": "a5fa32f1f744d4af",
+      "parent": "ded1919126531be9",
+      "attributes": {
+        "tool.name": "file",
+        "alk.reward": 1,
+        "alk.decision": true,
+        "alk.quantity": true,
+        "alk.evidence": true,
+        "alk.observed": true,
+        "alk.coverage": true,
+        "alk.format": true,
+        "alk.withinBudget": true
+      }
+    },
+    {
+      "name": "research.review_draft",
+      "traceId": "cfb20c6ed3a1767429ddbc6b71495716",
+      "spanId": "ded1919126531be9",
+      "parent": null,
+      "attributes": {
+        "table.code": "TPS00001",
+        "case.id": "TPS00001/freq=A;geo=FR;indic_de=JAN;time=2025",
+        "alk.reward": 1
+      }
+    }
+  ]
+}

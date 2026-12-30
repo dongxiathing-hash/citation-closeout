@@ -1,0 +1,146 @@
+{
+  "TPS00001": {
+    "change-number": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "change-flag-only": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "duplicate-key": {
+      "acceptedStructural": 0,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "swap-period-labels": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "transpose-two-values": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "drop-occupied-row": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "row-permutation": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "time-column-permutation": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "eol-only": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "axis-order-preserving": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    }
+  },
+  "TOUR_OCC_ARNAT": {
+    "change-number": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "change-flag-only": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "duplicate-key": {
+      "acceptedStructural": 0,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "swap-period-labels": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "transpose-two-values": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "drop-occupied-row": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 0,
+      "acceptedComplete": 0,
+      "n": 24,
+      "expectedAccept": false
+    },
+    "row-permutation": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "time-column-permutation": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "eol-only": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    },
+    "axis-order-preserving": {
+      "acceptedStructural": 24,
+      "acceptedNumeric": 24,
+      "acceptedComplete": 24,
+      "n": 24,
+      "expectedAccept": true
+    }
+  }
+}

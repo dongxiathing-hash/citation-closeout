@@ -1,0 +1,281 @@
+{
+  "kind": "Frozen public aggregate statistical cell trial; locally graded by real ALK, not organizer evaluation",
+  "seed": 461930,
+  "rows": 1184,
+  "bySource": {
+    "TPS00001": {
+      "verified": {
+        "n": 293,
+        "pass": 293,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 275,
+            "falseExact": 0
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 10,
+            "falseExact": 0
+          }
+        }
+      },
+      "specialist": {
+        "n": 293,
+        "pass": 293,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 275,
+            "falseExact": 0
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 10,
+            "falseExact": 0
+          }
+        }
+      },
+      "publicV32": {
+        "n": 293,
+        "pass": 0,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 0,
+            "falseExact": 0
+          }
+        }
+      },
+      "numeric": {
+        "n": 293,
+        "pass": 275,
+        "falseExact": 18,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 275,
+            "falseExact": 0
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 8
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 0,
+            "falseExact": 10
+          }
+        }
+      },
+      "idle": {
+        "n": 293,
+        "pass": 0,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 0,
+            "falseExact": 0
+          }
+        }
+      },
+      "summaryCopy": {
+        "n": 293,
+        "pass": 0,
+        "falseExact": 293,
+        "byGold": {
+          "report": {
+            "n": 275,
+            "pass": 0,
+            "falseExact": 275
+          },
+          "ambiguous": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 8
+          },
+          "approximate": {
+            "n": 10,
+            "pass": 0,
+            "falseExact": 10
+          }
+        }
+      }
+    },
+    "TOUR_OCC_ARNAT": {
+      "verified": {
+        "n": 891,
+        "pass": 891,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 838,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 45,
+            "falseExact": 0
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          }
+        }
+      },
+      "specialist": {
+        "n": 891,
+        "pass": 891,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 838,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 45,
+            "falseExact": 0
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          }
+        }
+      },
+      "publicV32": {
+        "n": 891,
+        "pass": 8,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          }
+        }
+      },
+      "numeric": {
+        "n": 891,
+        "pass": 846,
+        "falseExact": 45,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 838,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 0,
+            "falseExact": 45
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 8,
+            "falseExact": 0
+          }
+        }
+      },
+      "idle": {
+        "n": 891,
+        "pass": 0,
+        "falseExact": 0,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 0,
+            "falseExact": 0
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 0
+          }
+        }
+      },
+      "summaryCopy": {
+        "n": 891,
+        "pass": 0,
+        "falseExact": 891,
+        "byGold": {
+          "report": {
+            "n": 838,
+            "pass": 0,
+            "falseExact": 838
+          },
+          "approximate": {
+            "n": 45,
+            "pass": 0,
+            "falseExact": 45
+          },
+          "not_reported": {
+            "n": 8,
+            "pass": 0,
+            "falseExact": 8
+          }
+        }
+      }
+    }
+  },
+  "flags": {
+    "(plain)": 1121,
+    "b": 6,
+    "p": 2,
+    "e": 55
+  }
+}

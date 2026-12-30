@@ -1,0 +1,514 @@
+[
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=FR;indic_de=JAN;time=2025",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=FR;indic_de=JAN;time=2025",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": true,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=FR;indic_de=JAN;time=2025",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=FR;indic_de=JAN;time=2025",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=DE;indic_de=JAN;time=2018",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=DE;indic_de=JAN;time=2018",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=DE;indic_de=JAN;time=2018",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=DE;indic_de=JAN;time=2018",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=HR;indic_de=JAN;time=2021",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=HR;indic_de=JAN;time=2021",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=HR;indic_de=JAN;time=2021",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=HR;indic_de=JAN;time=2021",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=EE;indic_de=JAN;time=2016",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=EE;indic_de=JAN;time=2016",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=EE;indic_de=JAN;time=2016",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TPS00001",
+    "scope": "freq=A;geo=EE;indic_de=JAN;time=2016",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=IT;nace_r2=I551-I553;time=2024;unit=NR",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=IT;nace_r2=I551-I553;time=2024;unit=NR",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=IT;nace_r2=I551-I553;time=2024;unit=NR",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=IT;nace_r2=I551-I553;time=2024;unit=NR",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=DOM;freq=A;geo=DE;nace_r2=I551-I553;time=2017;unit=NR",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=DOM;freq=A;geo=DE;nace_r2=I551-I553;time=2017;unit=NR",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=DOM;freq=A;geo=DE;nace_r2=I551-I553;time=2017;unit=NR",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=DOM;freq=A;geo=DE;nace_r2=I551-I553;time=2017;unit=NR",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=FOR;freq=A;geo=FR;nace_r2=I551-I553;time=2023;unit=NR",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=FOR;freq=A;geo=FR;nace_r2=I551-I553;time=2023;unit=NR",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=FOR;freq=A;geo=FR;nace_r2=I551-I553;time=2023;unit=NR",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=FOR;freq=A;geo=FR;nace_r2=I551-I553;time=2023;unit=NR",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=HR;nace_r2=I551-I553;time=2019;unit=NR",
+    "mode": "good",
+    "reward": 1,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": true,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=HR;nace_r2=I551-I553;time=2019;unit=NR",
+    "mode": "idle",
+    "reward": 0,
+    "steps": 1,
+    "checks": {
+      "decision": false,
+      "quantity": false,
+      "evidence": false,
+      "observed": false,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=HR;nace_r2=I551-I553;time=2019;unit=NR",
+    "mode": "copy",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": false,
+      "evidence": false,
+      "observed": true,
+      "coverage": false,
+      "format": true,
+      "withinBudget": true
+    }
+  },
+  {
+    "table": "TOUR_OCC_ARNAT",
+    "scope": "c_resid=TOTAL;freq=A;geo=HR;nace_r2=I551-I553;time=2019;unit=NR",
+    "mode": "wrong-source",
+    "reward": 0,
+    "steps": 3,
+    "checks": {
+      "decision": true,
+      "quantity": true,
+      "evidence": false,
+      "observed": true,
+      "coverage": true,
+      "format": true,
+      "withinBudget": true
+    }
+  }
+]
