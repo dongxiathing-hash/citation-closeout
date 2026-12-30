@@ -6,7 +6,9 @@ A report can contain the right number from the wrong paper. It can confuse valid
 
 **[Watch the V3.2 captioned demonstration](demo-v32.mp4)** · [Offline evidence viewer](evidence-v32.html) · [Results and reproducibility record](v32-results.json)
 
-AI-assisted development and evaluation are disclosed. This is a local runnable environment and deterministic reference policy, **not** an official leaderboard result, hosted rollout, or evaluated LLM.
+**[Run the source-backed judge lab](cell-proof/README.md)** · [Complete 1:47 demo, including live browser run](cell-proof/evidence/jury-demo.mp4) · [Actual Future AGI trace](cell-proof/evidence/jury-trace.png). Change the seed, inspect one real Eurostat cell, and see which of the agents passes; the original text benchmark remains unchanged.
+
+**Human-led, AI-assisted.** The entrant set the goal and evaluation constraints; AI implemented the software and ran its tests. This is a local runnable environment and deterministic reference policy, **not** an official leaderboard result, hosted rollout, or evaluated LLM.
 
 ## Judge it in one minute
 
@@ -83,6 +85,6 @@ This bounded grammar is not open-domain reading or a trained model. It deliberat
 
 Key source files: `v3-world.mjs` (unchanged grade/protocol), `v32-policy.mjs` and `v32-semantics.mjs` (frozen reference), `v32-test.mjs`, `v32-report.mjs` and `v32-negative.mjs` (local verification), `v32-trace.mjs` (actual local FITracer). The release fingerprint is recorded in `v32-results.json`. The prior V3/V3.1 parsers and authored fixtures remain only for comparative reproduction.
 
-The public factual examples contain short normalized factual extracts with direct source links: [ASVspoof5 pinned AASIST README](https://github.com/asvspoof-challenge/asvspoof5/blob/fe23d3053a0889b305d98c9e4cadf418c213d972/Baseline-AASIST/README.md#L30), [Iris](https://scikit-learn.org/1.5/modules/generated/sklearn.datasets.load_iris.html), [Wine](https://scikit-learn.org/1.8/modules/generated/sklearn.datasets.load_wine.html), [MNIST](https://www.tensorflow.org/datasets/catalog/mnist), and [Fashion-MNIST](https://www.tensorflow.org/datasets/catalog/fashion_mnist). No third-party dataset files, model weights, or full webpages are redistributed. “Not reported” applies only to the supplied packet, not to the whole literature.
+The public factual examples contain short normalized factual extracts with direct source links: [ASVspoof5 pinned AASIST README](https://github.com/asvspoof-challenge/asvspoof5/blob/fe23d3053a0889b305d98c9e4cadf418c213d972/Baseline-AASIST/README.md#L30), [Iris](https://scikit-learn.org/1.5/modules/generated/sklearn.datasets.load_iris.html), [Wine](https://scikit-learn.org/1.8/modules/generated/sklearn.datasets.load_wine.html), [MNIST](https://www.tensorflow.org/datasets/catalog/mnist), and [Fashion-MNIST](https://www.tensorflow.org/datasets/catalog/fashion_mnist). The original text benchmark redistributes no third-party dataset files, model weights or full webpages. The optional cell-proof lab includes four attributed, explicitly reusable Eurostat public aggregate data responses; its source-specific license and transformation notes are in [cell-proof/README.md](cell-proof/README.md). “Not reported” applies only to the supplied packet, not to the whole literature.
 
 [Future AGI Hacks participant guide](https://spaces.geekroom.co.in/images/programs/future-agi-hacks/participant-guide.pdf) · [Official ALK documentation](https://docs.futureagi.com/docs/agent-learning-kit/evals)

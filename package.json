@@ -33,7 +33,11 @@
     "trace-v32": "node v32-trace.mjs",
     "demo-v32": "node judge-demo-v32.mjs",
     "test-v1": "node --test test.mjs",
-    "demo-v1": "node benchmark.mjs --demo"
+    "demo-v1": "node benchmark.mjs --demo",
+    "cell-studio": "node cell-proof/studio.mjs",
+    "jury-cells": "node cell-proof/stage.mjs --printed-draft --scope \"freq=A;geo=FR;indic_de=JAN;time=2025\"",
+    "study-cells": "node cell-proof/jury.mjs --all",
+    "test-cells": "python3 cell-proof/verify.py"
   },
   "dependencies": {
     "@future-agi/agent-learning-kit": "0.4.1",
